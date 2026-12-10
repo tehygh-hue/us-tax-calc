@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://us-tax-calc.dynv6.net/sitemap.xml
